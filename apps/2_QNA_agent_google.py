@@ -7,7 +7,6 @@ from langchain_groq import ChatGroq
 
 llm = ChatGroq(model="openai/gpt-oss-20b")
 search = GoogleSerperAPIWrapper()
-search.run(" address of TechsSimplus Learning?")
 
 agent = create_agent(
     model= llm,
