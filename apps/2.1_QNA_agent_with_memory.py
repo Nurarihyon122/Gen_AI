@@ -6,7 +6,7 @@ from langchain.agents import create_agent
 from langchain_groq import ChatGroq
 from langgraph.checkpoint.memory import InMemorySaver as memory
 
-llm = ChatGroq(model="openai/gpt-oss-20b")
+llm = ChatGroq(model="openai/gpt-oss-120b")
 search = GoogleSerperAPIWrapper()
 memory = memory()
 
